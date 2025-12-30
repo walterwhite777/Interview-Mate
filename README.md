@@ -1,35 +1,56 @@
 # Interview-Mate
 
-**Interview-Mate** is an AI-powered platform for practicing job interviews and receiving instant, structured feedback. It simulates real interview scenarios using voice and text, leveraging advanced AI models to generate questions and analyze candidate responses.
+Interview-Mate is an AI-powered interview preparation platform designed to simulate real-world interview scenarios and provide structured, actionable feedback. The application allows users to practice interviews through both text and voice interactions, helping them improve communication, technical clarity, and overall interview performance.
 
-## Features
+The project focuses on building an end-to-end system that combines frontend user experience, backend logic, authentication, and AI-driven evaluation.
 
-- 🤖 **AI-Generated Interview Questions:** Practice with questions tailored to your chosen role, experience level, and tech stack.
-- 🗣️ **Voice & Text Interview Simulation:** Interact with an AI interviewer in real-time, mimicking real interview conditions.
-- ⭐ **Instant Feedback:** Receive detailed, category-based feedback on your performance, including communication, technical knowledge, problem-solving, and more.
-- 🔒 **User Authentication:** Secure sign-up and sign-in with Firebase.
-- 💻 **Modern UI:** Responsive, accessible design using Next.js, Tailwind CSS, and Radix UI components.
+---
 
-## Tech Stack
+## Project Overview
 
-- **Frontend:** Next.js 15, React 19, Tailwind CSS
-- **Backend/Serverless:** Next.js API routes
-- **AI/ML:** Google Gemini, OpenAI GPT-4 (via Vapi and ai-sdk)
-- **Authentication & Database:** Firebase (client and admin SDKs)
-- **Voice/Transcription:** Vapi, Deepgram, 11labs
-- **Form Handling:** React Hook Form, Zod validation
-- **UI Components:** Radix UI, Lucide Icons, shadcn/ui
+Interview-Mate enables candidates to practice interviews tailored to specific roles, experience levels, and skill sets. The platform generates interview questions dynamically and evaluates user responses across multiple dimensions, offering detailed feedback to support continuous improvement.
+
+Key objectives of the project include:
+- Simulating realistic interview environments
+- Providing instant, structured performance feedback
+- Demonstrating full-stack application development with AI integration
+
+---
+
+## Key Features
+
+- AI-driven interview question generation based on role and skill selection
+- Text and voice-based interview simulation
+- Structured feedback across communication, technical understanding, and problem-solving
+- Secure user authentication and session management
+- Responsive and accessible user interface
+
+---
+
+## Technology Stack
+
+- **Frontend**: Next.js, React, Tailwind CSS
+- **Backend**: Next.js API routes (serverless architecture)
+- **AI Integration**: Google Gemini, OpenAI GPT models
+- **Authentication & Database**: Firebase (Client and Admin SDKs)
+- **Voice & Transcription**: Vapi, Deepgram, ElevenLabs
+- **Form Handling & Validation**: React Hook Form, Zod
+- **UI Components**: Radix UI, shadcn/ui, Lucide Icons
+
+---
 
 ## Getting Started
 
-### 1. Clone the repository
+### Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/interview-mate.git
-cd interview-mate
+git clone https://github.com/walterwhite777/Interview-Mate.git
+cd Interview-Mate
 ```
 
-### 2. Install dependencies
+---
+
+### Install Dependencies
 
 ```bash
 npm install
@@ -37,27 +58,32 @@ npm install
 yarn install
 ```
 
-### 3. Set up environment variables
+---
 
-Create a `.env.local` file in the root directory and add your Firebase, Vapi, and AI provider credentials:
+### Environment Setup
+
+Create a `.env.local` file in the root directory and configure the required environment variables for Firebase, AI providers, and voice services.
 
 ```
-NEXT_PUBLIC_FIREBASE_API_KEY=...
-NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN=...
-NEXT_PUBLIC_FIREBASE_PROJECT_ID=...
-NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET=...
-NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID=...
-NEXT_PUBLIC_FIREBASE_APP_ID=...
-NEXT_PUBLIC_FIREBASE_MEASUREMENT_ID=...
-FIREBASE_PROJECT_ID=...
-FIREBASE_CLIENT_EMAIL=...
-FIREBASE_PRIVATE_KEY=...
-NEXT_PUBLIC_VAPI_WEB_TOKEN=...
-NEXT_PUBLIC_VAPI_WORKFLOW_ID=...
-# Add any other required API keys
+NEXT_PUBLIC_FIREBASE_API_KEY=
+NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN=
+NEXT_PUBLIC_FIREBASE_PROJECT_ID=
+NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET=
+NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID=
+NEXT_PUBLIC_FIREBASE_APP_ID=
+NEXT_PUBLIC_FIREBASE_MEASUREMENT_ID=
+
+FIREBASE_PROJECT_ID=
+FIREBASE_CLIENT_EMAIL=
+FIREBASE_PRIVATE_KEY=
+
+NEXT_PUBLIC_VAPI_WEB_TOKEN=
+NEXT_PUBLIC_VAPI_WORKFLOW_ID=
 ```
 
-### 4. Run the development server
+---
+
+### Run the Application
 
 ```bash
 npm run dev
@@ -65,29 +91,45 @@ npm run dev
 yarn dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) to view the app.
+The application will be available at:
+```
+http://localhost:3000
+```
+
+---
 
 ## Project Structure
 
-- `app/` – Next.js app directory (routes, layouts, API)
-- `components/` – Reusable React components
-- `firebase/` – Firebase client and admin setup
-- `lib/` – Utility functions and server actions
-- `constants/` – Static mappings and configuration
-- `public/` – Static assets (images, icons)
-- `types/` – TypeScript type definitions
+```
+Interview-Mate/
+├── app/            # Next.js app directory (routes, layouts, APIs)
+├── components/     # Reusable UI components
+├── firebase/       # Firebase client and admin configuration
+├── lib/            # Utility functions and server-side logic
+├── constants/      # Static configuration and mappings
+├── public/         # Static assets
+├── types/          # TypeScript type definitions
+└── README.md       # Documentation
+```
 
-## Scripts
+---
 
-- `npm run dev` – Start the development server
-- `npm run build` – Build for production
-- `npm start` – Start the production server
-- `npm run lint` – Lint the codebase
+## Use Cases
 
-## Contributing
+- Interview preparation for technical and non-technical roles
+- Practicing communication and problem-solving skills
+- AI-assisted self-evaluation and feedback
+- Learning full-stack application design with AI integration
 
-Pull requests and issues are welcome! Please open an issue to discuss your ideas or report bugs.
+---
 
-## License
+## Future Enhancements
 
-[MIT](LICENSE) (add a LICENSE file if you haven’t already)
+- Advanced scoring and performance tracking
+- Custom interview templates per company or role
+- Enhanced analytics for long-term progress monitoring
+- Improved personalization using user history
+
+---
+
+This project demonstrates hands-on experience in building a scalable, full-stack AI application by integrating frontend interfaces, backend APIs, authentication systems, and AI-powered evaluation workflows.
